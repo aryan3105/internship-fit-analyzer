@@ -1,0 +1,2 @@
+We are hiring an AI/ML intern with strong Python skills. The intern will work on FastAPI services, machine learning workflows, NLP features, retrieval-augmented generation pipelines, and model experimentation. Familiarity with Git, SQL, Docker, PyTorch, and REST APIs is preferred. Exposure to React is a plus.
+

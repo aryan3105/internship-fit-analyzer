@@ -1,0 +1,2 @@
+I am a 6th semester B.Tech CSE AI/ML student from Nagpur. I have built a local-first AI assistant using Python, FastAPI, React, FAISS, Ollama, LangChain, Git, HTML, CSS, and JavaScript. I have worked on document upload, vector search, answer evaluation, and planning workflows. I am interested in AI/ML, backend development, NLP, and software engineering internships.
+
